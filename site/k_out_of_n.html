@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+    <!-- Стили для формул -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    <script type="module" src="/js code/view/formula_search.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иткин Виктор Юрьевич</title>
+  <link rel="stylesheet" href="/site_style.css">
+</head>
+<body>
+
+  <nav class="topbar" id="menu"></nav>
+  <script type="module" src="/menu.js"></script>
+
+  <div class="center_container">
+  <div>
+    <a href="/index.html" class="site-name">Главная</a> / Научные проекты / Надёжность системы "$k$-из-$n$"
+
+    <h1>Надёжность системы "$k$-из-$n$"</h1>
+
+    <p>Рассматривается модель надёжности системы "$k$-из-$n$", т.е. система, состоящая из $n$ элементов, считается 
+        работоспособной, если исправны хотя бы $k$ из них. Наработка до отказа считается показательно распределённой 
+        случайной величиной, а время ремонта имеет произвольное распределение.</p>
+    <p>Процесс функционирования описывается системой дифференциальных уравнений в частных производных, которая в 
+        установившемся режиме превращается в систему обыкновенных дифференциальных уравнений.</p>
+    <p>В качестве практического примера рассмотрен многониточный участок газопровода на переходе через Байдарацкую губу:</p>
+    <img class="image" src="/images/k_out_of_n_map.png" alt="Карта байдарацкой губы">
+
+    <p>Получены модельные вероятности отказа системы для разных вариантов распределения времени ремонта:</p>
+    <img class="image" src="/images/k_out_of_n_pipelines_prob.png" alt="Вероятности отказа участка трубопроводов">
+
+    <p>Участок газопровода на переходе через Байдарацкую губу оборудован 4-мя газоперекачивающими агрегатами, но для 
+        корректной работы достаточно двух из них, поэтому и компрессорную станцию можно описать моделью "$k$-из-$n$". 
+        Модельные вероятности приведены на рисунке:</p>
+     <img class="image" src="/images/k_out_of_n_compressors_prob.png" alt="Вероятности отказа КС">
+
+     Работа выполнена совместно с <a href="https://gubkin.ru/gallery/prof/detail.php?ID=1258" 
+     target="_blank" rel="noopener noreferrer">проф. В.В. Рыковым</a> и 
+     <a href="https://gubkin.ru/gallery/prof/detail.php?ID=1277" target="_blank" rel="noopener noreferrer">
+        проф. М.Г. Сухаревым</a>. По результатам была опубликована 
+     <a href="/articles/k_out_of_n 2020.pdf" target="_blank" rel="noopener noreferrer">статья</a>.
+  </div>
+  </div>
+</body>
+</html>
