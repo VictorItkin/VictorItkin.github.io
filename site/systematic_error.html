@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иткин Виктор Юрьевич</title>
+  <link rel="stylesheet" href="/site_style.css">
+</head>
+<body>
+
+  <nav class="topbar" id="menu"></nav>
+  <script type="module" src="/menu.js"></script>
+
+  <div class="center_container">
+  <div>
+    <a href="/index.html" class="site-name">Главная</a> / Научные проекты / Идентификация систематических ошибок
+
+    <h1>Идентификация систематических ошибок</h1>
+
+    <p>Рассматривается система с дублированием измерений давления на магистральном газопроводе. Дублирование позволяет 
+     оценить наличие систематической погрешности, однако небольшая систематическая погрешность не является признаком 
+     неисправности датчика. Необходимо разработать метод, который позволил бы выявить погрешность, превышающую заданный 
+     порог.</p>
+    <p>На основании статистического исследования реальных данных установлено, что последовательность измерений представляет 
+      собой стационарный временной ряд, который хорошо описывается авторегрессионной моделью. В работе предлагается следующий 
+      метод идентификации:</p>
+    <ul class="list">
+      <li>строится авторегрессионная модель с константой для разности одновременных показаний датчиков;</li>
+      <li>с помощью двух односторонних критериев Стьюдента (TOST - two one-sided t-tests) проверяется гипотеза о том, 
+        что константа авторегрессионной модели отклоняется от нуля не более, чем на заданную величину.
+      </li>
+    </ul>
+
+    <p>Техника проверки с помощью двух односторонних критериев проиллюстрирована на рисунке:</p>
+    <img class="image" src="/images/tost.png" alt="TOST - two one-sided t-tests">
+    <p>В работе исследованы показатели надёжности метода, т.е. вероятностей отвергнуть верное предположение (ошибки I рода): 
+    </p>
+    <img class="image" src="/images/error_type_I.png" alt="Вероятности ошибок I рода">
+    <p>и принять неверное предположение (ошибки II рода):</p>
+    <img class="image" src="/images/error_type_II.png" alt="Вероятности ошибок II рода">
+
+    Работа выполнена совместно с 
+    <a href="https://gubkin.ru/faculty/automation_and_computer_science/chairs_and_departments/atp/ujanin.php" 
+    target="_blank" rel="noopener noreferrer">В.В. Южаниным</a> и 
+    <a href="https://gubkin.ru/faculty/automation_and_computer_science/chairs_and_departments/asu/staff.php" 
+    target="_blank" rel="noopener noreferrer">М.С. Ульяновым</a>, по результатам была опубликована 
+    <a href="/articles/Идентификация систематической погрешности 2022.pdf" target="_blank" rel="noopener noreferrer">
+      статья</a>.
+  </div>
+  </div>
+</body>
+</html>
