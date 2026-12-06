@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <!-- Стили для формул -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    <script type="module" src="/js code/view/formula_search.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иткин Виктор Юрьевич</title>
+  <link rel="stylesheet" href="/site_style.css">
+</head>
+<body>
+
+  <nav class="topbar" id="menu"></nav>
+  <script type="module" src="/menu.js"></script>
+
+  <div class="center_container">
+  <div>
+    <a href="/index.html" class="site-name">Главная</a> / Научные проекты / Уточнение площади пожара
+
+    <h1>Уточнение площади пожара</h1>
+
+    <p>По спутниковым данным получены измерения контуров гарей после пожаров: грубые - с разрешением 1 км, и более 
+        точные - с разрешением 10.8 м, а также достаточно точные контуры торфяников, тоже с разрешением 10.8 м.</p>
+    <p><i>Задача</i>: исследовать возможность получения более точных оценок площади гарей на торфяниках на основе только 
+        грубых измерений.</p>
+    <p>В статье <a href="http://d33.infospace.ru/jr_d33/2021v18n4/178-192.pdf"  target="_blank" rel="noopener noreferrer">
+        Е.А. Лупяна и др. (2021)</a> получена уточняющая степенная формула зависимости реальной площади $\widehat S$ 
+        произвольной гари от её площади $S$, оценённой по грубым измерениям:</p>
+        <p>$\widehat S = 0.09S^{1.21}$</p>
+        <p>Авторы рекомендовали применять эту формулу для гарей с площадью более 800 га.</p>
+        <p>Используя тот же подход, мы получили аналогичную формулу для площади гари на торфянике:</p>
+        <p>$\widehat S = S^{0.59}$</p>
+        <p>График зависимости в логарифмическом масштабе представлен на рисунке:</p>
+        <img class="image" src="/images/Model_log.png" alt="Уточнённая площадь гари на торфянике">
+        <p>Модель позволяет снизить погрешность оценки площади с 5000% до 1400%. Эту погрешность можно считать одинаковой для 
+            всех исследованных пожаров, а мы исследовали пожары с площадями от 1 га до 700 га. Распространять эту модель на 
+            более широкий диапазон площадей следует с большой осторожностью.</p>
+        <p>Было установлено,  что формула Е.А. Лупяна и др. хорошо описывает наши данные, т.е. гари с площадями от 1 га до 
+            700 га (без привязки к торфяникам):</p>
+        <img class="image" src="/images/Model_log_full_fires.png" alt="Уточнённая площадь произвольной гари">
+        <p>Работа выполнена совместно с 
+        <a href="https://ilan.ras.ru/medvedeva-mariya-andreevna/" target="_blank" rel="noopener noreferrer">
+        М.А. Медведевой</a> в рамках сотрудничества с 
+        <a href="https://ilan.ras.ru/" target="_blank" rel="noopener noreferrer">ИЛАН РАН</a>.
+  </div>
+  </div>
+</body>
+</html>
